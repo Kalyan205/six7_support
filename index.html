@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support | Dolaksoft</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; background:#f6f7fb; color:#111; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 60px; }
+    .card { background:#fff; border-radius: 16px; padding: 22px; box-shadow: 0 10px 24px rgba(0,0,0,.06); border: 1px solid rgba(0,0,0,.06); }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 22px 0 10px; font-size: 18px; }
+    p, li { line-height: 1.6; }
+    .muted { color:#555; }
+    .pill { display:inline-block; padding: 6px 10px; border-radius: 999px; background: #eef2ff; color:#1f2a72; font-size: 13px; }
+    a { color:#0a58ca; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .grid { display:grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 820px){ .grid { grid-template-columns: 1fr 1fr; } }
+    .foot { margin-top: 18px; font-size: 13px; color:#666; }
+    code { background:#f1f3f7; padding:2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="pill">Dolaksoft Support</div>
+      <h1>Support</h1>
+      <p class="muted">Need help with a Dolaksoft app? We’re here to help.</p>
+
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:dolaksoft@gmail.com">dolaksoft@gmail.com</a>
+      </p>
+
+      <h2>What to include in your email</h2>
+      <ul>
+        <li>App name + version (example: <code>1.2.0</code>)</li>
+        <li>Your device model + iOS version</li>
+        <li>Steps to reproduce the issue</li>
+        <li>Screenshots or screen recording (if possible)</li>
+      </ul>
+
+      <div class="grid">
+        <div>
+          <h2>Common quick fixes</h2>
+          <ul>
+            <li>Force quit the app and reopen</li>
+            <li>Restart your device</li>
+            <li>Update to the latest iOS</li>
+            <li>Install the latest app update</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Billing / Purchases</h2>
+          <ul>
+            <li>Purchases are handled by Apple.</li>
+            <li>If your purchase isn’t restored, tell us the Apple ID used and the product name.</li>
+            <li>Try the in-app <b>Restore Purchases</b> button (if available).</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="foot">Last updated: <span id="d"></span></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("d").textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
